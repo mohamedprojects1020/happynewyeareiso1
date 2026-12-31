@@ -26,9 +26,7 @@ const ROSES: { x: number; y: number; size: number }[] = [
   { x: 0.27, y: 0.36, size: 0.30 },
   { x: 0.73, y: 0.36, size: 0.30 },
   { x: 0.50, y: 0.39, size: 0.33 },
-];]
 ];
-
 // The staging, in seconds from entering the scene.
 const FLY = 1.2;
 const FLY_GAP = 0.42;
