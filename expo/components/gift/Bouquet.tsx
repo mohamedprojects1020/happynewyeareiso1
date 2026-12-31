@@ -16,7 +16,6 @@ const ROSE = [require("../../assets/rose.png"), require("../../assets/rose2.png"
 
 // Where each rose rests, as fractions of the wrap's box, back row first so the front ones overlap them.
 const ROSES: { x: number; y: number; size: number }[] = [
-  const ROSES: { x: number; y: number; size: number }[] = [
   { x: 0.50, y: 0.10, size: 0.31 },
   { x: 0.30, y: 0.15, size: 0.30 },
   { x: 0.70, y: 0.15, size: 0.30 },
@@ -27,7 +26,7 @@ const ROSES: { x: number; y: number; size: number }[] = [
   { x: 0.27, y: 0.36, size: 0.30 },
   { x: 0.73, y: 0.36, size: 0.30 },
   { x: 0.50, y: 0.39, size: 0.33 },
-];
+];]
 ];
 
 // The staging, in seconds from entering the scene.
