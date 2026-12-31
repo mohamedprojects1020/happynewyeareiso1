@@ -1,0 +1,34 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "EISO 2027",
+        "subtitle": "Preview the experience",
+        "description": "EISO 2027 opens with a simple preview you can start with a single tap.\n\nThe app is built around a polished, atmospheric design: elegant typography with Arabic and classical Latin typefaces, soft gradients, glass and blur effects, and smooth animations that respond to your touch with subtle haptic feedback.\n\nFeatures you can see today:\n\n- A one-tap start preview screen\n- An owner code entry option\n- Refined visual design with layered gradients and glass effects\n- Sound support and haptic feedback\n- Notification support\n- Quick actions from the home screen icon\n\nOpen the app, tap Start Preview, and take a first look.",
+        "keywords": [
+          "owner",
+          "code",
+          "design",
+          "arabic",
+          "typography",
+          "haptic",
+          "audio",
+          "gradient",
+          "glass",
+          "notifications"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Eiso 2027",
+        "shortDescription": "Start a preview with refined design, Arabic typography, and smooth motion.",
+        "fullDescription": "EISO 2027 greets you with a clean entry screen and a single clear action: Start Preview. One tap and you are in.\n\nThe experience is shaped by its visual style. Elegant Arabic and classical Latin typefaces sit on soft gradients, with glass and blur effects that give each screen depth. Animations feel fluid, and light haptic feedback responds as you interact.\n\nFor those with access, an owner code option is available right on the first screen, so you can enter your code without searching through menus.\n\nWhat you will find in the app:\n\n- A one-tap preview start\n- Owner code entry\n- Layered gradient and glass-style visuals\n- Arabic and Latin typography\n- Audio playback support\n- Haptic feedback on interaction\n- Notification support\n- Quick actions from the home screen icon\n\nIf you land on a screen that does not exist, a Go to home screen link takes you straight back to the start.\n\nInstall it, tap Start Preview, and explore the design for yourself."
+      }
+    }
+  }
+}
