@@ -1,9 +1,9 @@
-# Roadmap — EISO 2027 gift app
+# Roadmap — EISO 2027 gift website
 
-- [x] Theme, fonts, time helpers (Cairo) + tests
-- [x] Artwork: roses, leaves, wrap, ribbon, petal, wax seal, fireworks backdrop, app icon
-- [x] Stages: countdown, reveal, password, envelope, letter, poem, tree, friendship timer, bouquet, final
-- [x] Music: uploaded song starts only on envelope open, control with play/pause + volume
-- [x] Owner preview mode (hidden)
-- [x] Check every stage in Quick view
-- [x] Owner preview opens directly in the Lovable preview (never in the installed app)
+Work happens in the website (`src/`) from now on; the phone app in `expo/` stays as it is.
+
+- [x] Website: palette, fonts, song, tree picture and artwork
+- [x] Scenes: countdown, greeting, password, envelope, letter, poem, tree, friendship timer, bouquet, final
+- [x] Music starts only on envelope click; play/pause and volume
+- [x] Owner preview (one click in the Lovable preview, hidden code on the public site)
+- [ ] Walk every scene in a browser at phone and desktop size
