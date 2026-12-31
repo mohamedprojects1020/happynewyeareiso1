@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "EISO 2027",
     "slug": "pfbb20d1b636749bdb7a9a26e8da4ec3f",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
     "scheme": "pfbb20d1b636749bdb7a9a26e8da4ec3f",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -24,10 +28,12 @@
       "expo-status-bar",
       "expo-web-browser",
       "expo-image",
-      "expo-font"
+      "expo-font",
+      "expo-audio"
     ],
     "android": {
       "package": "app.pfbb20d1b636749bdb7a9a26e8da4ec3f"
-    }
+    },
+    "backgroundColor": "#1a0509"
   }
 }
